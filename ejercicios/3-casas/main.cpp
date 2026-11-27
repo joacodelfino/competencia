@@ -20,6 +20,25 @@ int main()
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    int cantidadCasosTotales;
+    cin >> cantidadCasosTotales;
+
+    for (int i = 0; i < cantidadCasosTotales; i++)
+    {
+        int cantCasosUno;
+        cin >> cantCasosUno;
+        int * elem = new int[cantCasosUno]();
+        int totalElem = 0;
+        for (int j = 0; j < cantCasosUno; j++)
+        {
+            
+        }
+        cout << totalElem << endl;
+        
+        
+    }
+    
+
     // TODO
     return 0;
 }
